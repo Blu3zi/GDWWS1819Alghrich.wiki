@@ -1,0 +1,1 @@
+![](https://github.com/Blu3zi/GDWWS1819Alghrich/blob/master/5e45878f-3102-4c4a-8735-69924dd6cbc8.jpg)
